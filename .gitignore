@@ -1,5 +1,12 @@
+# ==========================================
+# AI DATA ANALYST AGENT
+# Git Ignore Configuration
+# ==========================================
+
 # macOS
 .DS_Store
+.AppleDouble
+.LSOverride
 
 # Python
 __pycache__/
@@ -7,17 +14,75 @@ __pycache__/
 *.pyo
 *.pyd
 
-# Virtual Environment
+# Virtual Environments
 .venv/
+venv/
+env/
+.venv_backup/
 
-# Environment Variables
+# Environment Variables and API Secrets
 .env
+.env.*
+!.env.example
 
-# VS Code
+# Streamlit Secrets
+.streamlit/secrets.toml
+
+# IDE Configuration
 .vscode/
-
-# Streamlit
-.streamlit/
+.idea/
 
 # Logs
 *.log
+logs/
+
+# Testing and Cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Build Files
+build/
+dist/
+*.egg-info/
+
+# Temporary LLM Responses
+llm_response.txt
+ollama_response.txt
+ollama_full_response.json
+
+# Backup Files
+requirements_backup.txt
+*.bak
+*.tmp
+
+# Generated Test Reports
+test_business_report.pdf
+
+# Private and Generated Data
+data/raw/*
+data/processed/*
+data/reports/*
+
+# Preserve Directory Placeholders
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/reports/.gitkeep
+
+# Downloaded AI Models and Cache
+.cache/
+.huggingface/
+models/
+*.safetensors
+*.gguf
+*.pt
+*.pth
+
+# Operating System Files
+Thumbs.db
+Desktop.ini
