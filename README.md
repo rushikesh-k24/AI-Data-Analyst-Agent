@@ -1,5 +1,30 @@
 # AI Data Analyst Agent
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://ai-data-analysis-agent-rushi.streamlit.app/)
+
+## Live Application
+
+The AI Data Analyst Agent is deployed on Streamlit Community Cloud
+and is publicly accessible.
+
+**[Launch AI Data Analyst Agent](https://ai-data-analysis-agent-rushi.streamlit.app/)**
+
+No installation, registration or personal API key is required.
+
+### Try the Application
+
+1. Upload a CSV or Excel dataset.
+2. Review the dataset profile and data quality report.
+3. Apply intelligent data cleaning recommendations.
+4. Generate an AI-powered interactive dashboard.
+5. Explore analytical findings and business recommendations.
+6. Download the analytical PDF report.
+
+> **Note:** The application operates using free-tier AI providers.
+> Response times and availability may vary depending on API quotas
+> and cloud resource limits. Avoid uploading confidential or
+> sensitive datasets.
+
 ### Transform Raw Data into Actionable Business Intelligence with AI
 
 An AI-powered data analytics platform that transforms raw datasets into interactive dashboards, evidence-based business insights, actionable recommendations, and downloadable analytical reports.
