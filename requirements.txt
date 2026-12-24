@@ -1,7 +1,10 @@
-# ==========================================
+# ============================================
 # AI DATA ANALYST AGENT
 # Python 3.13
-# ==========================================
+# ============================================
+
+# PyTorch CPU package index
+--extra-index-url https://download.pytorch.org/whl/cpu
 
 # Data Processing
 pandas==3.0.3
@@ -16,7 +19,11 @@ plotly==6.9.0
 
 # Semantic Intelligence and Embeddings
 sentence-transformers==5.6.0
-torch==2.13.0
+
+# Platform-specific PyTorch installation
+torch==2.13.0+cpu; sys_platform == "linux" and platform_machine == "x86_64"
+torch==2.13.0; sys_platform != "linux" or platform_machine != "x86_64"
+
 transformers==5.13.1
 huggingface-hub==1.23.0
 tokenizers==0.22.2
